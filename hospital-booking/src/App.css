@@ -1,0 +1,32 @@
+
+/* App.css */
+
+/* Style the whole page */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Main div inside App.js */
+div {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Style the main heading */
+h1 {
+  color: #333;
+  font-size: 2em;
+}
+
+/* Optional: style paragraphs if you add them */
+p {
+  color: #555;
+  font-size: 1.2em;
+}
+
+/* Add spacing around the header if needed */
+header {
+  margin-bottom: 20px;
+}
